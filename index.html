@@ -1,6 +1,33 @@
 <!DOCTYPE html>
 <html lang="th">
-<head>
+<head><style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f6ff;
+  }
+
+  nav {
+    background: #183b56;
+    padding: 18px;
+    text-align: center;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #8dd6ff;
+  }
+
+  main {
+    padding: 30px;
+  }
+</style>
   <meta charset="UTF-8">
   <title>ตัวอย่างการแบ่งหน้าด้วย Frameset</title>
 </head>
@@ -10,7 +37,12 @@
   <noframes>
     <body>
       <p>เบราว์เซอร์ของคุณไม่รองรับการใช้งานเฟรม กรุณาเปิดดู <a href="home.html">หน้าหลัก</a></p>
-    </body>
+    </body><nav><a href="index.html">หน้าแรก</a>
+  <a href="home.html">Home</a>
+  <a href="about.html">ประวัติส่วนตัว</a>
+  <a href="contact.html">ติดต่อ</a>
+  <a href="lesson.html">บทเรียน</a>
+</nav>
   </noframes>
 </frameset>
 </html>
